@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/access.schema.json",
+  "title": "Access Domain Objects",
+  "oneOf": [
+    {
+      "title": "Anonymous entitlement",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "surveyId",
+        "mode",
+        "passwordHash",
+        "consumed"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surveyId": {
+          "type": "string"
+        },
+        "mode": {
+          "const": "anonymous"
+        },
+        "passwordHash": {
+          "type": "string",
+          "minLength": 20
+        },
+        "consumed": {
+          "type": "boolean"
+        }
+      }
+    },
+    {
+      "title": "Personal entitlement",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "surveyId",
+        "mode",
+        "participantId",
+        "passwordHash",
+        "status"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surveyId": {
+          "type": "string"
+        },
+        "mode": {
+          "const": "personal"
+        },
+        "participantId": {
+          "type": "string"
+        },
+        "passwordHash": {
+          "type": "string",
+          "minLength": 20
+        },
+        "status": {
+          "enum": [
+            "not_started",
+            "started",
+            "completed"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Participant",
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "schemaVersion",
+        "surveyId",
+        "participantId",
+        "email",
+        "lastName",
+        "firstName",
+        "title"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surveyId": {
+          "type": "string"
+        },
+        "participantId": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "lastName": {
+          "type": "string"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "customFields": {
+          "type": "object"
+        }
+      }
+    }
+  ]
+}

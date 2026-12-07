@@ -1,0 +1,12 @@
+{
+    "schemaVersion": "1.0",
+    "surveyId": "survey-personal-2026",
+    "participantId": "p-828b5227417d906e",
+    "email": "personal06@example.test",
+    "lastName": "Falk",
+    "firstName": "Felix",
+    "title": "",
+    "customFields": {
+        "organization": "Testorganisation 6"
+    }
+}

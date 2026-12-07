@@ -1,0 +1,2145 @@
+{
+    "schemaVersion": "1.0",
+    "id": "survey-5x5-verteidigung",
+    "slug": "5x5-verteidigung",
+    "state": "published",
+    "mode": "anonymous",
+    "title": "5X5-Verteidigung",
+    "description": "Anonyme regionale Befragung von Rechtsanwältinnen und Rechtsanwälten der Arbeitsgemeinschaft Strafrecht im Bonner AnwaltVerein. Das 5×5-Konzept umfasst jeweils fünf Kernfragen zu fünf Themengebieten der Strafverteidigungspraxis im Landgerichtsbezirk Bonn und im Bezirk des Oberlandesgerichts Köln.",
+    "startAt": "2026-09-10T07:00:08+00:00",
+    "expiresAt": "2027-03-10T18:00:00+00:00",
+    "publishedAt": "2026-09-11T07:00:08+00:00",
+    "privacy": {
+        "controller": {
+            "name": "Bonner AnwaltVerein e.V.",
+            "address": "Wilhelmstr. 21-23, 53111 Bonn",
+            "email": "info@bonner-anwaltverein.de"
+        },
+        "purpose": "Berufspolitische und organisatorische Erhebung zur tatsächlichen Strafverteidigungspraxis, zu regionalen Abläufen und zur Zusammenarbeit mit Gerichten und Staatsanwaltschaft im Landgerichtsbezirk Bonn.",
+        "legalBasis": {
+            "type": "legitimate_interest",
+            "reference": "Art. 6 Abs. 1 Satz 1 lit. f DSGVO; berechtigtes Interesse an einer regionalen berufspolitischen Mitgliederbefragung und an der Verbesserung der Zusammenarbeit innerhalb der Strafrechtspflege."
+        },
+        "specialCategoryData": false,
+        "privacyNotice": "Die Umfrage wird anonym durchgeführt. Teilnehmerstammdaten werden ausschließlich zur Erstellung individueller Einladungen verwendet und technisch getrennt von den Antworten gespeichert. Anonyme Antworten enthalten keine participantId, kein Einladungstoken, keine IP-Adresse, keinen User-Agent und keinen personenbezogenen Abschlusszeitpunkt. Vor dem endgültigen Absenden verbleibt ein Zwischenstand ausschließlich lokal im verwendeten Browser. Bitte nennen Sie in Kommentaren keine identifizierenden personenbezogenen Angaben.",
+        "dataSubjectContact": "Bonner AnwaltVerein e.V., Wilhelmstr. 21-23, 53111 Bonn, info@bonner-anwaltverein.de"
+    },
+    "retention": {
+        "participantDataDays": 90,
+        "responseDataDays": 365,
+        "outboxDataDays": 90,
+        "reportDataDays": 365,
+        "auditDataDays": null
+    },
+    "methodology": {
+        "population": {
+            "type": "closed_population",
+            "size": null
+        },
+        "sampling": {
+            "type": "census"
+        },
+        "pretest": {
+            "performed": false,
+            "notes": "Drei synthetische Dummy-Teilnehmer sind für den technischen Pretest vorgesehen."
+        }
+    },
+    "sections": [
+        {
+            "id": "sec-00",
+            "title": "Erfahrungsbasis",
+            "description": "Diese Angaben dienen ausschließlich dazu, Bewertungen nach tatsächlicher Erfahrung einzuordnen. Sie zählen nicht zu den 25 Kernfragen des 5×5-Konzepts.",
+            "order": 1,
+            "questionIds": [
+                "f01",
+                "f02"
+            ]
+        },
+        {
+            "id": "sec-01",
+            "title": "1. beA und elektronische Strafakte",
+            "description": "Praxis der elektronischen Akte, technische Nutzbarkeit und Kommunikation über beA.",
+            "order": 2,
+            "questionIds": [
+                "q01",
+                "q02",
+                "q02a",
+                "q03",
+                "q03a",
+                "q04",
+                "q05"
+            ]
+        },
+        {
+            "id": "sec-02",
+            "title": "2. Terminierung und Terminsabstimmung",
+            "description": "Terminierungspraxis, Berücksichtigung von Verhinderungen und Zusammenarbeit bei Hauptverhandlungen.",
+            "order": 3,
+            "questionIds": [
+                "q06",
+                "q07",
+                "q08",
+                "q09",
+                "q09a",
+                "q10"
+            ]
+        },
+        {
+            "id": "sec-03",
+            "title": "3. Pflichtverteidigerbeiordnung",
+            "description": "Beiordnungspraxis, Wahlpflichtverteidigung, Transparenz und Verteilung von Amts wegen.",
+            "order": 4,
+            "questionIds": [
+                "q11",
+                "q11a",
+                "q12",
+                "q13",
+                "q14",
+                "q15",
+                "q15a"
+            ]
+        },
+        {
+            "id": "sec-04",
+            "title": "4. Festsetzung der Pflichtverteidigervergütung",
+            "description": "Bearbeitungsdauer, Beanstandungen, Kürzungen und Einheitlichkeit der Festsetzungspraxis.",
+            "order": 5,
+            "questionIds": [
+                "q16",
+                "q17",
+                "q18",
+                "q18a",
+                "q19",
+                "q19a",
+                "q20"
+            ]
+        },
+        {
+            "id": "sec-05",
+            "title": "5. Kommunikation, Verfahrensorganisation und Zusammenarbeit",
+            "description": "Erreichbarkeit, Reaktionsgeschwindigkeit und professionelle Zusammenarbeit im Landgerichtsbezirk Bonn.",
+            "order": 6,
+            "questionIds": [
+                "q21",
+                "q22",
+                "q23",
+                "q24",
+                "q24a",
+                "q25"
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "id": "f01",
+            "type": "multiple_choice",
+            "text": "Bei welchen Stellen waren Sie im Jahr 2025 in Straf- oder Bußgeldsachen tatsächlich tätig?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                },
+                {
+                    "value": "sta-bonn",
+                    "label": "Staatsanwaltschaft Bonn"
+                },
+                {
+                    "value": "gsta-koeln",
+                    "label": "Generalstaatsanwaltschaft Köln"
+                }
+            ],
+            "minSelections": 1,
+            "maxSelections": 10,
+            "randomizeOptions": false
+        },
+        {
+            "id": "f02",
+            "type": "matrix",
+            "text": "Wie viele Verfahren haben Sie im Jahr 2025 bei den folgenden Stellen ungefähr bearbeitet?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                },
+                {
+                    "value": "sta-bonn",
+                    "label": "Staatsanwaltschaft Bonn"
+                },
+                {
+                    "value": "gsta-koeln",
+                    "label": "Generalstaatsanwaltschaft Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": "0",
+                    "label": "keine"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10"
+                },
+                {
+                    "value": "11-20",
+                    "label": "11–20"
+                },
+                {
+                    "value": "gt20",
+                    "label": "mehr als 20"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q01",
+            "type": "single_choice",
+            "text": "Wie häufig stand Ihnen in Strafverfahren im Jahr 2025 die elektronische Akte bei erstmaliger Akteneinsicht vollständig zur Verfügung?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "nie"
+                },
+                {
+                    "value": 2,
+                    "label": "selten"
+                },
+                {
+                    "value": 3,
+                    "label": "teilweise"
+                },
+                {
+                    "value": 4,
+                    "label": "überwiegend"
+                },
+                {
+                    "value": 5,
+                    "label": "immer"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung / nicht einschlägig"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q02",
+            "type": "single_choice",
+            "text": "Wie beurteilen Sie die technische Nutzbarkeit der Ihnen überlassenen elektronischen Strafakten?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "sehr schlecht"
+                },
+                {
+                    "value": 2,
+                    "label": "eher schlecht"
+                },
+                {
+                    "value": 3,
+                    "label": "befriedigend"
+                },
+                {
+                    "value": 4,
+                    "label": "gut"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr gut"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung / nicht einschlägig"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q02a",
+            "type": "multiple_choice",
+            "text": "Welche Probleme treten bei elektronischen Strafakten besonders häufig auf?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "missing",
+                    "label": "fehlende Dokumente"
+                },
+                {
+                    "value": "order",
+                    "label": "fehlerhafte Reihenfolge"
+                },
+                {
+                    "value": "scan",
+                    "label": "schlechte Scanqualität"
+                },
+                {
+                    "value": "search",
+                    "label": "fehlende Durchsuchbarkeit"
+                },
+                {
+                    "value": "toc",
+                    "label": "fehlende oder unbrauchbare Inhaltsverzeichnisse"
+                },
+                {
+                    "value": "large",
+                    "label": "sehr große oder unübersichtliche Dateien"
+                },
+                {
+                    "value": "media",
+                    "label": "Medieninhalte fehlen"
+                },
+                {
+                    "value": "other",
+                    "label": "sonstige technische Probleme"
+                }
+            ],
+            "minSelections": 1,
+            "maxSelections": 8,
+            "randomizeOptions": false
+        },
+        {
+            "id": "q03",
+            "type": "single_choice",
+            "text": "Wie häufig mussten Sie im Jahr 2025 wegen fehlender, unvollständiger oder technisch nicht nutzbarer Bestandteile der elektronischen Akte nachfassen?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "nie"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2 Mal"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "gt10",
+                    "label": "mehr als 10 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q03a",
+            "type": "multiple_choice",
+            "text": "Bei welcher Stelle traten solche Probleme auf?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                },
+                {
+                    "value": "sta-bonn",
+                    "label": "Staatsanwaltschaft Bonn"
+                },
+                {
+                    "value": "gsta-koeln",
+                    "label": "Generalstaatsanwaltschaft Köln"
+                }
+            ],
+            "minSelections": 1,
+            "maxSelections": 10,
+            "randomizeOptions": false
+        },
+        {
+            "id": "q04",
+            "type": "single_choice",
+            "text": "Wie zuverlässig funktioniert aus Ihrer Sicht die Kommunikation mit Gericht und Staatsanwaltschaft über das beA?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "sehr unzuverlässig"
+                },
+                {
+                    "value": 2,
+                    "label": "eher unzuverlässig"
+                },
+                {
+                    "value": 3,
+                    "label": "teils/teils"
+                },
+                {
+                    "value": 4,
+                    "label": "eher zuverlässig"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr zuverlässig"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q05",
+            "type": "numeric_scale",
+            "text": "Wie bewerten Sie den derzeit erreichten Stand der Digitalisierung des Strafverfahrens im Landgerichtsbezirk Bonn insgesamt?",
+            "required": true,
+            "measurementLevel": "metric",
+            "analysis": {
+                "mean": true,
+                "median": true,
+                "standardDeviation": true,
+                "confidenceInterval": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "scale": {
+                "min": 0,
+                "max": 10,
+                "step": 1,
+                "minLabel": "Digitalisierung erschwert meine Arbeit erheblich",
+                "maxLabel": "Digitalisierung erleichtert meine Arbeit erheblich"
+            }
+        },
+        {
+            "id": "q06",
+            "type": "matrix",
+            "text": "Wie häufig werden Ihre bereits bestehenden Terminsbindungen vor der Bestimmung eines Hauptverhandlungstermins abgefragt?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "nie"
+                },
+                {
+                    "value": 2,
+                    "label": "selten"
+                },
+                {
+                    "value": 3,
+                    "label": "gelegentlich"
+                },
+                {
+                    "value": 4,
+                    "label": "häufig"
+                },
+                {
+                    "value": 5,
+                    "label": "immer"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q07",
+            "type": "matrix",
+            "text": "Wie häufig werden von Ihnen mitgeteilte Terminskollisionen oder Verhinderungen bei der Terminierung tatsächlich berücksichtigt?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "nie"
+                },
+                {
+                    "value": 2,
+                    "label": "selten"
+                },
+                {
+                    "value": 3,
+                    "label": "gelegentlich"
+                },
+                {
+                    "value": 4,
+                    "label": "häufig"
+                },
+                {
+                    "value": 5,
+                    "label": "immer"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q08",
+            "type": "matrix",
+            "text": "Mit welchem zeitlichen Vorlauf erhalten Sie typischerweise Kenntnis von einem neu bestimmten Hauptverhandlungstermin?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": "lt1w",
+                    "label": "weniger als 1 Woche"
+                },
+                {
+                    "value": "1-2w",
+                    "label": "1 bis unter 2 Wochen"
+                },
+                {
+                    "value": "2-4w",
+                    "label": "2 bis unter 4 Wochen"
+                },
+                {
+                    "value": "1-2m",
+                    "label": "1 bis unter 2 Monate"
+                },
+                {
+                    "value": "2-3m",
+                    "label": "2 bis unter 3 Monate"
+                },
+                {
+                    "value": "ge3m",
+                    "label": "3 Monate oder länger"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q09",
+            "type": "single_choice",
+            "text": "Wie häufig kam es im Jahr 2025 zu kurzfristigen Terminsaufhebungen oder Terminsverlegungen durch das Gericht?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "nie"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2 Mal"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "gt10",
+                    "label": "mehr als 10 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q09a",
+            "type": "single_choice",
+            "text": "Wie häufig erfolgte die Mitteilung einer solchen Terminsaufhebung oder Terminsverlegung weniger als drei Werktage vor dem Termin?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "nie"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2 Mal"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "gt10",
+                    "label": "mehr als 10 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q10",
+            "type": "matrix",
+            "text": "Wie bewerten Sie die Zusammenarbeit mit den Gerichten bei der Abstimmung umfangreicher oder mehrtägiger Hauptverhandlungen?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "sehr schlecht"
+                },
+                {
+                    "value": 2,
+                    "label": "eher schlecht"
+                },
+                {
+                    "value": 3,
+                    "label": "befriedigend"
+                },
+                {
+                    "value": 4,
+                    "label": "gut"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr gut"
+                },
+                {
+                    "value": "na",
+                    "label": "keine entsprechende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q11",
+            "type": "boolean",
+            "text": "Wurden Sie im Jahr 2025 von Amts wegen als Pflichtverteidigerin oder Pflichtverteidiger beigeordnet, ohne zuvor von der beschuldigten Person als gewünschte Verteidigung benannt worden zu sein?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": true,
+                    "label": "Ja"
+                },
+                {
+                    "value": false,
+                    "label": "Nein"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q11a",
+            "type": "single_choice",
+            "text": "Wie häufig wurden Sie im Jahr 2025 auf diese Weise von Amts wegen beigeordnet?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "1",
+                    "label": "1 Mal"
+                },
+                {
+                    "value": "2",
+                    "label": "2 Mal"
+                },
+                {
+                    "value": "3",
+                    "label": "3 Mal"
+                },
+                {
+                    "value": "4-5",
+                    "label": "4–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "gt10",
+                    "label": "mehr als 10 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q12",
+            "type": "single_choice",
+            "text": "Wie häufig wurden Sie im Jahr 2025 als Pflichtverteidigerin oder Pflichtverteidiger beigeordnet, nachdem die beschuldigte Person Sie zuvor ausdrücklich als gewünschte Verteidigung benannt hatte?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "nie"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2 Mal"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "11-20",
+                    "label": "11–20 Mal"
+                },
+                {
+                    "value": "gt20",
+                    "label": "mehr als 20 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q13",
+            "type": "single_choice",
+            "text": "Wie häufig wurde nach Ihrer Erfahrung dem ausdrücklichen Wunsch einer beschuldigten Person nach Beiordnung einer bestimmten Verteidigerin oder eines bestimmten Verteidigers entsprochen?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "nie"
+                },
+                {
+                    "value": 2,
+                    "label": "selten"
+                },
+                {
+                    "value": 3,
+                    "label": "ungefähr in der Hälfte der Fälle"
+                },
+                {
+                    "value": 4,
+                    "label": "überwiegend"
+                },
+                {
+                    "value": 5,
+                    "label": "immer"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q14",
+            "type": "single_choice",
+            "text": "Wie beurteilen Sie die Transparenz der gerichtlichen Auswahlpraxis bei Pflichtverteidigerbestellungen ohne Benennung einer bestimmten Verteidigerin oder eines bestimmten Verteidigers?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": true,
+                "required": false,
+                "maxLength": 2000,
+                "includeInReports": true,
+                "label": "Optional: Worin sehen Sie das wesentliche Problem?"
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "überhaupt nicht transparent"
+                },
+                {
+                    "value": 2,
+                    "label": "eher nicht transparent"
+                },
+                {
+                    "value": 3,
+                    "label": "teils/teils"
+                },
+                {
+                    "value": 4,
+                    "label": "überwiegend transparent"
+                },
+                {
+                    "value": 5,
+                    "label": "vollständig transparent"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q15",
+            "type": "single_choice",
+            "text": "Wie beurteilen Sie die Verteilung von Pflichtverteidigerbestellungen von Amts wegen innerhalb der örtlichen Strafverteidigerschaft?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "sehr unausgewogen"
+                },
+                {
+                    "value": 2,
+                    "label": "eher unausgewogen"
+                },
+                {
+                    "value": 3,
+                    "label": "nicht beurteilbar / neutral"
+                },
+                {
+                    "value": 4,
+                    "label": "eher ausgewogen"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr ausgewogen"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q15a",
+            "type": "multiple_choice",
+            "text": "Bei welchem Gericht oder welchen Gerichten können Sie die Verteilungspraxis beurteilen?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "minSelections": 1,
+            "maxSelections": 8,
+            "randomizeOptions": false
+        },
+        {
+            "id": "q16",
+            "type": "matrix",
+            "text": "Wie lange dauert es nach Ihrer Erfahrung typischerweise von der Einreichung eines Vergütungsfestsetzungsantrags bis zur Festsetzung?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": "lt2w",
+                    "label": "weniger als 2 Wochen"
+                },
+                {
+                    "value": "2-4w",
+                    "label": "2 bis unter 4 Wochen"
+                },
+                {
+                    "value": "1-2m",
+                    "label": "1 bis unter 2 Monate"
+                },
+                {
+                    "value": "2-3m",
+                    "label": "2 bis unter 3 Monate"
+                },
+                {
+                    "value": "3-6m",
+                    "label": "3 bis unter 6 Monate"
+                },
+                {
+                    "value": "ge6m",
+                    "label": "6 Monate oder länger"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q17",
+            "type": "single_choice",
+            "text": "Bei welchem Anteil Ihrer Vergütungsfestsetzungsanträge erfolgt die beantragte Festsetzung ohne vorherige Beanstandung oder Rückfrage?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "lt25",
+                    "label": "unter 25 %"
+                },
+                {
+                    "value": "25-49",
+                    "label": "25–49 %"
+                },
+                {
+                    "value": "50-74",
+                    "label": "50–74 %"
+                },
+                {
+                    "value": "75-89",
+                    "label": "75–89 %"
+                },
+                {
+                    "value": "90-99",
+                    "label": "90–99 %"
+                },
+                {
+                    "value": "100",
+                    "label": "100 %"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q18",
+            "type": "single_choice",
+            "text": "Wie häufig wurden Ihre Pflichtverteidigervergütungsanträge im Jahr 2025 beanstandet oder teilweise gekürzt?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "nie"
+                },
+                {
+                    "value": "1-2",
+                    "label": "1–2 Mal"
+                },
+                {
+                    "value": "3-5",
+                    "label": "3–5 Mal"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10 Mal"
+                },
+                {
+                    "value": "gt10",
+                    "label": "mehr als 10 Mal"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q18a",
+            "type": "single_choice",
+            "text": "Wie viele Vergütungsfestsetzungsanträge haben Sie im Jahr 2025 ungefähr insgesamt gestellt?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "0",
+                    "label": "keinen"
+                },
+                {
+                    "value": "1-5",
+                    "label": "1–5"
+                },
+                {
+                    "value": "6-10",
+                    "label": "6–10"
+                },
+                {
+                    "value": "11-20",
+                    "label": "11–20"
+                },
+                {
+                    "value": "21-50",
+                    "label": "21–50"
+                },
+                {
+                    "value": "gt50",
+                    "label": "mehr als 50"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q19",
+            "type": "single_choice",
+            "text": "Wie häufig hielten Sie die gegen Ihre Vergütungsanträge erhobenen Beanstandungen oder vorgenommenen Kürzungen rechtlich für nicht berechtigt?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "nie"
+                },
+                {
+                    "value": 2,
+                    "label": "selten"
+                },
+                {
+                    "value": 3,
+                    "label": "gelegentlich"
+                },
+                {
+                    "value": 4,
+                    "label": "häufig"
+                },
+                {
+                    "value": 5,
+                    "label": "nahezu immer"
+                },
+                {
+                    "value": "na",
+                    "label": "keine entsprechende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q19a",
+            "type": "multiple_choice",
+            "text": "Welche Positionen waren von aus Ihrer Sicht unberechtigten Beanstandungen oder Kürzungen betroffen?",
+            "required": true,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "grundgebuehr",
+                    "label": "Grundgebühr"
+                },
+                {
+                    "value": "verfahrensgebuehr",
+                    "label": "Verfahrensgebühr"
+                },
+                {
+                    "value": "terminsgebuehr",
+                    "label": "Terminsgebühr"
+                },
+                {
+                    "value": "laengenzuschlag",
+                    "label": "Längenzuschlag"
+                },
+                {
+                    "value": "4141",
+                    "label": "zusätzliche Gebühr Nr. 4141 VV RVG"
+                },
+                {
+                    "value": "4142",
+                    "label": "Einziehungsgebühr Nr. 4142 VV RVG"
+                },
+                {
+                    "value": "reise",
+                    "label": "Reisekosten / Abwesenheitsgeld"
+                },
+                {
+                    "value": "kopien",
+                    "label": "Kopien / Aktenauszüge"
+                },
+                {
+                    "value": "auslagen",
+                    "label": "sonstige Auslagen"
+                },
+                {
+                    "value": "ust",
+                    "label": "Umsatzsteuer"
+                },
+                {
+                    "value": "sonstiges",
+                    "label": "sonstiges"
+                }
+            ],
+            "minSelections": 1,
+            "maxSelections": 11,
+            "randomizeOptions": false
+        },
+        {
+            "id": "q20",
+            "type": "matrix",
+            "text": "Wie vorhersehbar und einheitlich erleben Sie die Praxis der Vergütungsfestsetzung beim jeweiligen Gericht?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "sehr uneinheitlich / unvorhersehbar"
+                },
+                {
+                    "value": 2,
+                    "label": "eher uneinheitlich"
+                },
+                {
+                    "value": 3,
+                    "label": "teils/teils"
+                },
+                {
+                    "value": 4,
+                    "label": "überwiegend einheitlich"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr einheitlich / vorhersehbar"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q21",
+            "type": "matrix",
+            "text": "Wie beurteilen Sie die Erreichbarkeit der für Strafsachen zuständigen Geschäftsstellen beziehungsweise Serviceeinheiten?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "sehr schlecht"
+                },
+                {
+                    "value": 2,
+                    "label": "eher schlecht"
+                },
+                {
+                    "value": 3,
+                    "label": "befriedigend"
+                },
+                {
+                    "value": 4,
+                    "label": "gut"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr gut"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q22",
+            "type": "matrix",
+            "text": "Wie beurteilen Sie die Reaktionsgeschwindigkeit auf organisatorische oder verfahrensbezogene Anfragen der Verteidigung?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "sehr langsam"
+                },
+                {
+                    "value": 2,
+                    "label": "eher langsam"
+                },
+                {
+                    "value": 3,
+                    "label": "unterschiedlich"
+                },
+                {
+                    "value": 4,
+                    "label": "eher schnell"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr schnell"
+                },
+                {
+                    "value": "na",
+                    "label": "keine Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q23",
+            "type": "matrix",
+            "text": "Wie erleben Sie die professionelle Zusammenarbeit zwischen Strafverteidigung und Richterschaft im jeweiligen Gericht?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true,
+                "median": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "rows": [
+                {
+                    "value": "ag-bonn",
+                    "label": "Amtsgericht Bonn"
+                },
+                {
+                    "value": "ag-euskirchen",
+                    "label": "Amtsgericht Euskirchen"
+                },
+                {
+                    "value": "ag-koenigswinter",
+                    "label": "Amtsgericht Königswinter"
+                },
+                {
+                    "value": "ag-rheinbach",
+                    "label": "Amtsgericht Rheinbach"
+                },
+                {
+                    "value": "ag-siegburg",
+                    "label": "Amtsgericht Siegburg"
+                },
+                {
+                    "value": "ag-waldbroel",
+                    "label": "Amtsgericht Waldbröl"
+                },
+                {
+                    "value": "lg-bonn",
+                    "label": "Landgericht Bonn"
+                },
+                {
+                    "value": "olg-koeln",
+                    "label": "Oberlandesgericht Köln"
+                }
+            ],
+            "columns": [
+                {
+                    "value": 1,
+                    "label": "sehr schlecht"
+                },
+                {
+                    "value": 2,
+                    "label": "eher schlecht"
+                },
+                {
+                    "value": 3,
+                    "label": "befriedigend"
+                },
+                {
+                    "value": 4,
+                    "label": "gut"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr gut"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q24",
+            "type": "single_choice",
+            "text": "Wie erleben Sie die professionelle Zusammenarbeit zwischen Strafverteidigung und Staatsanwaltschaft Bonn?",
+            "required": true,
+            "measurementLevel": "ordinal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": 1,
+                    "label": "sehr schlecht"
+                },
+                {
+                    "value": 2,
+                    "label": "eher schlecht"
+                },
+                {
+                    "value": 3,
+                    "label": "befriedigend"
+                },
+                {
+                    "value": 4,
+                    "label": "gut"
+                },
+                {
+                    "value": 5,
+                    "label": "sehr gut"
+                },
+                {
+                    "value": "na",
+                    "label": "keine hinreichende Erfahrung"
+                }
+            ],
+            "randomizeOptions": false
+        },
+        {
+            "id": "q24a",
+            "type": "multiple_choice",
+            "text": "In welchen Bereichen besteht aus Ihrer Sicht Verbesserungsbedarf in der Zusammenarbeit mit der Staatsanwaltschaft Bonn?",
+            "required": false,
+            "measurementLevel": "nominal",
+            "analysis": {
+                "frequencies": true,
+                "percentages": true
+            },
+            "comment": {
+                "enabled": false,
+                "required": false,
+                "maxLength": 0,
+                "includeInReports": false
+            },
+            "options": [
+                {
+                    "value": "reach",
+                    "label": "Erreichbarkeit"
+                },
+                {
+                    "value": "files",
+                    "label": "Akteneinsicht"
+                },
+                {
+                    "value": "scheduling",
+                    "label": "Terminabsprachen"
+                },
+                {
+                    "value": "investigation",
+                    "label": "Kommunikation im Ermittlungsverfahren"
+                },
+                {
+                    "value": "detention",
+                    "label": "Haftsachen"
+                },
+                {
+                    "value": "organization",
+                    "label": "Verständigung über organisatorische Fragen"
+                },
+                {
+                    "value": "seizure",
+                    "label": "Rückgabe / Bearbeitung sichergestellter Gegenstände"
+                },
+                {
+                    "value": "other",
+                    "label": "sonstiges"
+                }
+            ],
+            "minSelections": 0,
+            "maxSelections": 8,
+            "randomizeOptions": false
+        },
+        {
+            "id": "q25",
+            "type": "numeric_scale",
+            "text": "Wenn Sie die Strafrechtspflege im Landgerichtsbezirk Bonn insgesamt betrachten: Wie gut funktioniert aus Ihrer Sicht die praktische Zusammenarbeit zwischen Strafverteidigung, Gerichten und Staatsanwaltschaft?",
+            "required": true,
+            "measurementLevel": "metric",
+            "analysis": {
+                "mean": true,
+                "median": true,
+                "standardDeviation": true,
+                "confidenceInterval": true
+            },
+            "comment": {
+                "enabled": true,
+                "required": false,
+                "maxLength": 3000,
+                "includeInReports": true,
+                "label": "Optional: Was funktioniert besonders gut, und an welcher Stelle besteht aus Ihrer Sicht der dringendste Verbesserungsbedarf?"
+            },
+            "scale": {
+                "min": 0,
+                "max": 10,
+                "step": 1,
+                "minLabel": "funktioniert äußerst schlecht",
+                "maxLabel": "funktioniert hervorragend"
+            }
+        }
+    ],
+    "logic": [
+        {
+            "targetType": "question",
+            "targetId": "q02a",
+            "condition": {
+                "questionId": "q02",
+                "operator": "in",
+                "value": [
+                    1,
+                    2
+                ]
+            }
+        },
+        {
+            "targetType": "question",
+            "targetId": "q03a",
+            "condition": {
+                "questionId": "q03",
+                "operator": "notEquals",
+                "value": "0"
+            }
+        },
+        {
+            "targetType": "question",
+            "targetId": "q09a",
+            "condition": {
+                "questionId": "q09",
+                "operator": "notEquals",
+                "value": "0"
+            }
+        },
+        {
+            "targetType": "question",
+            "targetId": "q11a",
+            "condition": {
+                "questionId": "q11",
+                "operator": "equals",
+                "value": true
+            }
+        },
+        {
+            "targetType": "question",
+            "targetId": "q19a",
+            "condition": {
+                "questionId": "q19",
+                "operator": "in",
+                "value": [
+                    3,
+                    4,
+                    5
+                ]
+            }
+        }
+    ],
+    "scales": [],
+    "analysis": {
+        "defaults": {
+            "confidenceLevel": 0.95,
+            "missingPolicy": "exclude_pairwise"
+        },
+        "questions": [],
+        "correlations": [],
+        "crossTables": [],
+        "comparisons": []
+    },
+    "participantFields": [],
+    "texts": {
+        "invitation": "Guten Tag {{salutation}},\n\nSie sind zur anonymen Befragung **{{surveyTitle}}** eingeladen. Die Umfrage bezieht sich auf die praktische Strafverteidigung im Landgerichtsbezirk Bonn und die Zusammenarbeit mit den dortigen Gerichten, der Staatsanwaltschaft Bonn sowie dem Oberlandesgericht Köln.\n\nTeilnahmelink: {{inviteUrl}}\n\nIndividuelles Passwort: `{{password}}`\n\nDie Antworten werden technisch getrennt von Ihren Einladungsdaten gespeichert. Ein Rückschluss von einer finalen Antwort auf Ihre Person ist im Survey-System nicht vorgesehen.\n\nDie Umfrage endet am {{expiresAt}}.",
+        "reminder": "Guten Tag {{salutation}},\n\nwir erinnern an die anonyme Befragung **{{surveyTitle}}**. Falls Sie bereits teilgenommen haben, betrachten Sie diese Nachricht bitte als gegenstandslos. Bei anonymen Umfragen wird der individuelle Teilnahmestatus nicht ausgewertet.\n\nTeilnahmelink: {{inviteUrl}}\n\nPasswort: `{{password}}`",
+        "surveyDescription": "5×5 bedeutet: fünf Kernfragen zu fünf Themengebieten. Bewertet werden die konkrete Übung im Landgerichtsbezirk Bonn und die praktische Zusammenarbeit. Zusätzliche Erfahrungs- und Folgefragen dienen nur der Einordnung und Vertiefung.",
+        "completionThanks": "Vielen Dank für Ihre Teilnahme an 5X5-Verteidigung. Ihre Antworten wurden anonym final übermittelt und können nach dem Absenden nicht mehr geändert werden.",
+        "resultsInformation": "Die Ergebnisse sollen der Arbeitsgemeinschaft Strafrecht des Bonner AnwaltVereins in aggregierter Form zur Verfügung gestellt und für die weitere berufspolitische Arbeit genutzt werden.",
+        "alreadyCompleted": "Dieser individuelle Zugang wurde bereits für eine finale anonyme Teilnahme verwendet.",
+        "expired": "Die Befragung 5X5-Verteidigung ist beendet."
+    }
+}

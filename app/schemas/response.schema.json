@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/response.schema.json",
+  "title": "Response",
+  "oneOf": [
+    {
+      "title": "Anonymous final response",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "surveyId",
+        "mode",
+        "state",
+        "responseId",
+        "answers",
+        "comments"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surveyId": {
+          "type": "string"
+        },
+        "mode": {
+          "const": "anonymous"
+        },
+        "state": {
+          "const": "final"
+        },
+        "responseId": {
+          "type": "string"
+        },
+        "answers": {
+          "type": "object"
+        },
+        "comments": {
+          "type": "object"
+        }
+      }
+    },
+    {
+      "title": "Personal response",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "surveyId",
+        "mode",
+        "state",
+        "participantId",
+        "answers",
+        "comments",
+        "presentationSeed"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "type": "string"
+        },
+        "surveyId": {
+          "type": "string"
+        },
+        "mode": {
+          "const": "personal"
+        },
+        "state": {
+          "enum": [
+            "draft",
+            "final"
+          ]
+        },
+        "participantId": {
+          "type": "string"
+        },
+        "answers": {
+          "type": "object"
+        },
+        "comments": {
+          "type": "object"
+        },
+        "presentationSeed": {
+          "type": "string"
+        },
+        "currentSectionId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "completedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    }
+  ]
+}

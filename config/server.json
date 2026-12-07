@@ -1,0 +1,8 @@
+{
+  "httpHost": "127.0.0.1",
+  "httpPort": 8080,
+  "fastCgiHost": "127.0.0.1",
+  "fastCgiPort": 9000,
+  "baseUrl": "http://127.0.0.1:8080",
+  "requireHttps": false
+}

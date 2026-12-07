@@ -1,0 +1,5 @@
+import React, { useEffect, useState } from 'react';
+import { Alert, Card, CardContent, Grid, Stack, Typography } from '@mui/material';
+import { api } from '../services/api';
+import AppIcon from '../components/AppIcon';
+export default function AdminDashboard(){const [surveys,setSurveys]=useState([]);const [error,setError]=useState('');useEffect(()=>{api('/api/admin/surveys').then(r=>setSurveys(r.surveys)).catch(e=>setError(e.message));},[]);const published=surveys.filter(s=>s.state==='published').length;const open=surveys.filter(s=>s.runtimeStatus==='open').length;return <Stack spacing={3}><div><Typography variant="h4">Dashboard</Typography><Typography color="text.secondary">Überblick über die lokalen Umfragen.</Typography></div>{error&&<Alert severity="error">{error}</Alert>}<Grid container spacing={2}>{[[surveys.length,'Umfragen','survey'],[published,'Veröffentlicht','check'],[open,'Derzeit offen','chart']].map(([v,l,i])=><Grid key={l} size={{xs:12,sm:4}}><Card><CardContent><AppIcon name={i} width={30}/><Typography variant="h3" sx={{mt:2}}>{v}</Typography><Typography color="text.secondary">{l}</Typography></CardContent></Card></Grid>)}</Grid></Stack>}

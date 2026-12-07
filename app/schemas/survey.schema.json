@@ -1,0 +1,663 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/survey.schema.json",
+  "title": "Survey",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "slug",
+    "state",
+    "mode",
+    "title",
+    "description",
+    "startAt",
+    "expiresAt",
+    "privacy",
+    "retention",
+    "methodology",
+    "sections",
+    "questions",
+    "logic",
+    "scales",
+    "analysis",
+    "participantFields",
+    "texts"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{2,63}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{2,63}$"
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "published"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "anonymous",
+        "personal"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 10000
+    },
+    "startAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expiresAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "publishedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "privacy": {
+      "type": "object",
+      "required": [
+        "controller",
+        "purpose",
+        "legalBasis",
+        "specialCategoryData",
+        "privacyNotice",
+        "dataSubjectContact"
+      ],
+      "properties": {
+        "controller": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legalBasis": {
+          "type": "object",
+          "required": [
+            "type",
+            "reference"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "consent",
+                "contract",
+                "legal_obligation",
+                "public_task",
+                "legitimate_interest",
+                "other"
+              ]
+            },
+            "reference": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "specialCategoryData": {
+          "type": "boolean"
+        },
+        "privacyNotice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataSubjectContact": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "retention": {
+      "type": "object",
+      "required": [
+        "participantDataDays",
+        "responseDataDays",
+        "outboxDataDays",
+        "reportDataDays"
+      ],
+      "properties": {
+        "participantDataDays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "responseDataDays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outboxDataDays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reportDataDays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "auditDataDays": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "methodology": {
+      "type": "object",
+      "required": [
+        "population",
+        "sampling",
+        "pretest"
+      ],
+      "properties": {
+        "population": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "closed_population",
+                "open_population",
+                "unknown"
+              ]
+            },
+            "size": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "sampling": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "census",
+                "random_sample",
+                "nonprobability_sample",
+                "unknown"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "pretest": {
+          "type": "object",
+          "required": [
+            "performed"
+          ],
+          "properties": {
+            "performed": {
+              "type": "boolean"
+            },
+            "notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "order",
+          "questionIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "questionIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    },
+    "logic": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "targetType",
+          "targetId",
+          "condition"
+        ],
+        "properties": {
+          "targetType": {
+            "enum": [
+              "question",
+              "section"
+            ]
+          },
+          "targetId": {
+            "type": "string"
+          },
+          "condition": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "scales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "items",
+          "score",
+          "analysis"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": [
+                "questionId",
+                "reverse"
+              ],
+              "properties": {
+                "questionId": {
+                  "type": "string"
+                },
+                "reverse": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "score": {
+            "type": "object",
+            "required": [
+              "method",
+              "minimumAnsweredRatio"
+            ],
+            "properties": {
+              "method": {
+                "enum": [
+                  "mean",
+                  "sum"
+                ]
+              },
+              "minimumAnsweredRatio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "analysis": {
+            "type": "object",
+            "required": [
+              "reliability"
+            ],
+            "properties": {
+              "reliability": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "cronbach_alpha"
+                  ]
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "analysis": {
+      "type": "object",
+      "required": [
+        "defaults",
+        "questions",
+        "correlations",
+        "crossTables",
+        "comparisons"
+      ],
+      "properties": {
+        "defaults": {
+          "type": "object",
+          "required": [
+            "confidenceLevel",
+            "missingPolicy"
+          ],
+          "properties": {
+            "confidenceLevel": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "exclusiveMaximum": 1
+            },
+            "missingPolicy": {
+              "enum": [
+                "exclude_pairwise",
+                "complete_case"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "questions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object"
+          }
+        },
+        "correlations": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "crossTables": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "comparisons": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "participantFields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "type",
+          "required"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "string",
+              "email",
+              "number",
+              "date",
+              "boolean"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "texts": {
+      "type": "object",
+      "required": [
+        "invitation",
+        "reminder",
+        "surveyDescription",
+        "completionThanks",
+        "resultsInformation",
+        "alreadyCompleted",
+        "expired"
+      ],
+      "properties": {
+        "invitation": {
+          "type": "string"
+        },
+        "reminder": {
+          "type": "string"
+        },
+        "personalThanksEmail": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "surveyDescription": {
+          "type": "string"
+        },
+        "completionThanks": {
+          "type": "string"
+        },
+        "resultsInformation": {
+          "type": "string"
+        },
+        "alreadyCompleted": {
+          "type": "string"
+        },
+        "expired": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "comment": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "required",
+        "maxLength",
+        "includeInReports"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "required": {
+          "const": false
+        },
+        "maxLength": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000
+        },
+        "includeInReports": {
+          "type": "boolean"
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 300
+        }
+      },
+      "additionalProperties": false
+    },
+    "option": {
+      "type": "object",
+      "required": [
+        "value",
+        "label"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "number",
+            "boolean"
+          ]
+        },
+        "label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "text",
+        "required",
+        "measurementLevel",
+        "analysis",
+        "comment"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "boolean",
+            "single_choice",
+            "multiple_choice",
+            "likert",
+            "numeric_scale",
+            "ranking",
+            "matrix"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "measurementLevel": {
+          "enum": [
+            "nominal",
+            "ordinal",
+            "interval_like",
+            "metric"
+          ]
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "minSelections": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maxSelections": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scale": {
+          "type": "object"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "randomizeOptions": {
+          "type": "boolean"
+        },
+        "analysis": {
+          "type": "object"
+        },
+        "comment": {
+          "$ref": "#/$defs/comment"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

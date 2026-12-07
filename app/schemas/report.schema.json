@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/report.schema.json",
+  "title": "Canonical Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "reportId",
+    "surveyId",
+    "surveyDigest",
+    "generatedAt",
+    "sample",
+    "methodology",
+    "questionResults",
+    "scaleResults",
+    "crossTables",
+    "correlations",
+    "comparisons",
+    "charts"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "reportId": {
+      "type": "string"
+    },
+    "surveyId": {
+      "type": "string"
+    },
+    "surveyDigest": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sample": {
+      "type": "object"
+    },
+    "methodology": {
+      "type": "object"
+    },
+    "questionResults": {
+      "type": "array"
+    },
+    "scaleResults": {
+      "type": "array"
+    },
+    "crossTables": {
+      "type": "array"
+    },
+    "correlations": {
+      "type": "array"
+    },
+    "comparisons": {
+      "type": "array"
+    },
+    "charts": {
+      "type": "array"
+    }
+  }
+}

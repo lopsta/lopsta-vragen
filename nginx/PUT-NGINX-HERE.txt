@@ -1,0 +1,15 @@
+NGINX WINDOWS PORTABLE
+======================
+
+Entpacken Sie den INHALT des offiziellen Nginx/Windows-ZIP direkt in diesen Ordner.
+Danach muss folgende Datei existieren:
+
+  nginx\nginx.exe
+
+Die bereits vorhandene Datei PUT-NGINX-HERE.txt darf dabei bestehen bleiben oder geloescht werden.
+
+Offizielle Download-Seite:
+  https://nginx.org/en/download.html
+
+Empfehlung: aktuelle Windows Mainline ZIP-Version.
+Es ist keine klassische Installation erforderlich.

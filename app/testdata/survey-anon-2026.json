@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": "1.0",
+  "id": "survey-anon-2026",
+  "slug": "digitale-angebote-2026",
+  "state": "published",
+  "mode": "anonymous",
+  "title": "Digitale Angebote 2026 – Testbefragung",
+  "description": "Synthetische Testumfrage zur Nutzung und Bewertung digitaler Angebote. Sie dient ausschließlich der technischen und methodischen Prüfung des Survey-Systems.",
+  "startAt": "2026-09-10T08:00:00+02:00",
+  "expiresAt": "2026-10-15T18:00:00+02:00",
+  "publishedAt": "2026-09-10T07:45:00+02:00",
+  "privacy": {
+    "controller": {
+      "name": "Beispielverband e. V.",
+      "address": "Musterstraße 1, 00000 Musterstadt",
+      "email": "datenschutz@example.com"
+    },
+    "purpose": "Technischer Test einer anonymen Mitgliederbefragung zu digitalen Angeboten.",
+    "legalBasis": {
+      "type": "legitimate_interest",
+      "reference": "Testfixture; produktiv projektspezifisch zu prüfen"
+    },
+    "specialCategoryData": false,
+    "privacyNotice": "Zugangs- und Antwortdaten werden technisch getrennt gespeichert. Vor dem endgültigen Absenden verbleiben Antworten bei dieser anonymen Befragung ausschließlich lokal im Browser. Bitte nennen Sie in Kommentaren keine identifizierenden Angaben.",
+    "dataSubjectContact": "datenschutz@example.com"
+  },
+  "retention": {
+    "participantDataDays": 60,
+    "responseDataDays": 365,
+    "outboxDataDays": 45,
+    "reportDataDays": 365,
+    "auditDataDays": null
+  },
+  "methodology": {
+    "population": {
+      "type": "closed_population",
+      "size": 20
+    },
+    "sampling": {
+      "type": "census"
+    },
+    "pretest": {
+      "performed": true,
+      "notes": "Technischer Preview-Test mit synthetischen Daten; kein inhaltlicher Feldpretest."
+    }
+  },
+  "sections": [
+    {
+      "id": "sec-01",
+      "title": "Nutzung",
+      "description": "Ihr bisheriger Umgang mit den digitalen Angeboten.",
+      "order": 1,
+      "questionIds": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05"
+      ]
+    },
+    {
+      "id": "sec-02",
+      "title": "Zufriedenheit und Qualität",
+      "description": "Bewertung zentraler Merkmale.",
+      "order": 2,
+      "questionIds": [
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11"
+      ]
+    },
+    {
+      "id": "sec-03",
+      "title": "Dokumentenservice und Formate",
+      "description": "Nutzung und künftige Angebotsformen.",
+      "order": 3,
+      "questionIds": [
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17"
+      ]
+    },
+    {
+      "id": "sec-04",
+      "title": "Bedienung und Information",
+      "description": "Technische Nutzung und Kommunikation.",
+      "order": 4,
+      "questionIds": [
+        "q18",
+        "q19",
+        "q20",
+        "q21",
+        "q22",
+        "q23",
+        "q24",
+        "q25"
+      ]
+    },
+    {
+      "id": "sec-05",
+      "title": "Digitale Sicherheit und Ausblick",
+      "description": "Selbsteinschätzung und zukünftige Prioritäten.",
+      "order": 5,
+      "questionIds": [
+        "q26",
+        "q27",
+        "q28",
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "single_choice",
+      "text": "Wie häufig nutzen Sie derzeit die digitalen Angebote des Verbands?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "never",
+          "label": "nie"
+        },
+        {
+          "value": "rare",
+          "label": "seltener als monatlich"
+        },
+        {
+          "value": "monthly",
+          "label": "monatlich"
+        },
+        {
+          "value": "weekly",
+          "label": "wöchentlich"
+        },
+        {
+          "value": "daily",
+          "label": "täglich oder nahezu täglich"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q02",
+      "type": "multiple_choice",
+      "text": "Welche digitalen Angebote haben Sie in den letzten zwölf Monaten genutzt?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "website",
+          "label": "Website"
+        },
+        {
+          "value": "newsletter",
+          "label": "Newsletter"
+        },
+        {
+          "value": "webinar",
+          "label": "Webinare"
+        },
+        {
+          "value": "documents",
+          "label": "Dokumentenservice"
+        },
+        {
+          "value": "events",
+          "label": "Online-Veranstaltungen"
+        },
+        {
+          "value": "none",
+          "label": "keines dieser Angebote"
+        }
+      ],
+      "minSelections": 1,
+      "maxSelections": 5,
+      "randomizeOptions": true
+    },
+    {
+      "id": "q03",
+      "type": "boolean",
+      "text": "Haben Sie in den letzten zwölf Monaten an mindestens einem Webinar teilgenommen?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q04",
+      "type": "numeric_scale",
+      "text": "Wie leicht finden Sie gesuchte Informationen auf der Website?",
+      "required": true,
+      "measurementLevel": "metric",
+      "analysis": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true,
+        "confidenceInterval": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "scale": {
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "minLabel": "sehr schwer",
+        "maxLabel": "sehr leicht"
+      }
+    },
+    {
+      "id": "q05",
+      "type": "single_choice",
+      "text": "Wie beurteilen Sie die Aktualität der bereitgestellten Informationen?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "sehr schlecht"
+        },
+        {
+          "value": 2,
+          "label": "eher schlecht"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "eher gut"
+        },
+        {
+          "value": 5,
+          "label": "sehr gut"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q06",
+      "type": "likert",
+      "text": "Die digitalen Angebote sind für meine berufliche Praxis nützlich.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q07",
+      "type": "likert",
+      "text": "Die Inhalte sind fachlich zuverlässig.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q08",
+      "type": "likert",
+      "text": "Die Navigation der digitalen Angebote ist unnötig kompliziert.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q09",
+      "type": "likert",
+      "text": "Die digitalen Angebote sparen mir Zeit.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q10",
+      "type": "likert",
+      "text": "Ich würde die digitalen Angebote Kolleginnen und Kollegen empfehlen.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": true,
+        "required": false,
+        "maxLength": 1500,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q11",
+      "type": "matrix",
+      "text": "Wie zufrieden sind Sie mit den folgenden Bereichen?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "rows": [
+        {
+          "value": "design",
+          "label": "Gestaltung"
+        },
+        {
+          "value": "search",
+          "label": "Suchfunktion"
+        },
+        {
+          "value": "content",
+          "label": "Inhaltstiefe"
+        },
+        {
+          "value": "speed",
+          "label": "Geschwindigkeit"
+        }
+      ],
+      "columns": [
+        {
+          "value": 1,
+          "label": "sehr unzufrieden"
+        },
+        {
+          "value": 2,
+          "label": "eher unzufrieden"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "eher zufrieden"
+        },
+        {
+          "value": 5,
+          "label": "sehr zufrieden"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q12",
+      "type": "boolean",
+      "text": "Haben Sie schon einmal den digitalen Dokumentenservice genutzt?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "text": "Wie häufig nutzen Sie den Dokumentenservice?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "never",
+          "label": "nie"
+        },
+        {
+          "value": "rare",
+          "label": "seltener als monatlich"
+        },
+        {
+          "value": "monthly",
+          "label": "monatlich"
+        },
+        {
+          "value": "weekly",
+          "label": "wöchentlich"
+        },
+        {
+          "value": "daily",
+          "label": "täglich oder nahezu täglich"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q14",
+      "type": "numeric_scale",
+      "text": "Wie wahrscheinlich ist es, dass Sie den Dokumentenservice künftig häufiger nutzen?",
+      "required": true,
+      "measurementLevel": "metric",
+      "analysis": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "scale": {
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "minLabel": "sehr unwahrscheinlich",
+        "maxLabel": "sehr wahrscheinlich"
+      }
+    },
+    {
+      "id": "q15",
+      "type": "ranking",
+      "text": "Bringen Sie die folgenden Verbesserungen in eine Rangfolge.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "rankFrequencies": true,
+        "meanRank": true,
+        "medianRank": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "search",
+          "label": "bessere Suche"
+        },
+        {
+          "value": "mobile",
+          "label": "bessere mobile Nutzung"
+        },
+        {
+          "value": "content",
+          "label": "mehr Fachinhalte"
+        },
+        {
+          "value": "alerts",
+          "label": "individuelle Hinweise"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "text": "Welche Formate wünschen Sie sich künftig häufiger?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "short",
+          "label": "Kurzbeiträge"
+        },
+        {
+          "value": "deep",
+          "label": "vertiefende Fachbeiträge"
+        },
+        {
+          "value": "video",
+          "label": "Videos"
+        },
+        {
+          "value": "webinar",
+          "label": "Webinare"
+        },
+        {
+          "value": "checklists",
+          "label": "Checklisten"
+        }
+      ],
+      "minSelections": 1,
+      "maxSelections": 3,
+      "randomizeOptions": true
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "text": "Welcher digitale Zugang ist für Sie im Alltag am wichtigsten?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "desktop",
+          "label": "Desktop/Laptop"
+        },
+        {
+          "value": "tablet",
+          "label": "Tablet"
+        },
+        {
+          "value": "mobile",
+          "label": "Smartphone"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "q18",
+      "type": "likert",
+      "text": "Ich kann die digitalen Angebote ohne besondere technische Kenntnisse nutzen.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q19",
+      "type": "likert",
+      "text": "Die Darstellung auf mobilen Geräten ist für mich ausreichend.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q20",
+      "type": "matrix",
+      "text": "Wie wichtig sind Ihnen die folgenden Eigenschaften digitaler Angebote?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "rows": [
+        {
+          "value": "privacy",
+          "label": "Datenschutz"
+        },
+        {
+          "value": "speed",
+          "label": "Geschwindigkeit"
+        },
+        {
+          "value": "clarity",
+          "label": "Übersichtlichkeit"
+        },
+        {
+          "value": "depth",
+          "label": "fachliche Tiefe"
+        }
+      ],
+      "columns": [
+        {
+          "value": 1,
+          "label": "unwichtig"
+        },
+        {
+          "value": 2,
+          "label": "eher unwichtig"
+        },
+        {
+          "value": 3,
+          "label": "mittel"
+        },
+        {
+          "value": 4,
+          "label": "eher wichtig"
+        },
+        {
+          "value": 5,
+          "label": "sehr wichtig"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q21",
+      "type": "boolean",
+      "text": "Fühlen Sie sich über neue digitale Angebote ausreichend informiert?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "text": "Über welchen zusätzlichen Kanal würden Sie Informationen bevorzugen?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "email",
+          "label": "E-Mail"
+        },
+        {
+          "value": "website",
+          "label": "Website"
+        },
+        {
+          "value": "push",
+          "label": "Push-Mitteilung"
+        },
+        {
+          "value": "event",
+          "label": "Veranstaltung"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "q23",
+      "type": "numeric_scale",
+      "text": "Wie hoch schätzen Sie insgesamt den Nutzen der digitalen Angebote ein?",
+      "required": true,
+      "measurementLevel": "metric",
+      "analysis": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true,
+        "confidenceInterval": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "scale": {
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "minLabel": "kein Nutzen",
+        "maxLabel": "sehr hoher Nutzen"
+      }
+    },
+    {
+      "id": "q24",
+      "type": "ranking",
+      "text": "Welche Ziele sollten bei der Weiterentwicklung zuerst verfolgt werden?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "rankFrequencies": true,
+        "meanRank": true,
+        "medianRank": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "quality",
+          "label": "fachliche Qualität"
+        },
+        {
+          "value": "ease",
+          "label": "Bedienbarkeit"
+        },
+        {
+          "value": "speed",
+          "label": "Geschwindigkeit"
+        },
+        {
+          "value": "range",
+          "label": "größere Angebotsbreite"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "text": "Welche Hemmnisse erschweren Ihnen die Nutzung?",
+      "required": false,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "time",
+          "label": "zu wenig Zeit"
+        },
+        {
+          "value": "unknown",
+          "label": "Angebote sind nicht bekannt"
+        },
+        {
+          "value": "complex",
+          "label": "Bedienung zu komplex"
+        },
+        {
+          "value": "irrelevant",
+          "label": "Inhalte nicht relevant"
+        },
+        {
+          "value": "none",
+          "label": "keine Hemmnisse"
+        }
+      ],
+      "minSelections": 0,
+      "maxSelections": 4,
+      "randomizeOptions": true
+    },
+    {
+      "id": "q26",
+      "type": "likert",
+      "text": "Ich fühle mich im Umgang mit digitalen Fachangeboten sicher.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q27",
+      "type": "likert",
+      "text": "Ich finde mich in neuen digitalen Anwendungen schnell zurecht.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q28",
+      "type": "likert",
+      "text": "Digitale Anwendungen überfordern mich häufig.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q29",
+      "type": "likert",
+      "text": "Ich kann technische Probleme meist selbst eingrenzen.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q30",
+      "type": "likert",
+      "text": "Ich probiere neue digitale Angebote grundsätzlich gern aus.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q31",
+      "type": "boolean",
+      "text": "Soll der Verband seine digitalen Angebote in den nächsten zwei Jahren ausbauen?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "text": "Welche Priorität sollte dieser Ausbau insgesamt haben?",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "sehr geringe Priorität"
+        },
+        {
+          "value": 2,
+          "label": "geringe Priorität"
+        },
+        {
+          "value": 3,
+          "label": "mittlere Priorität"
+        },
+        {
+          "value": 4,
+          "label": "hohe Priorität"
+        },
+        {
+          "value": 5,
+          "label": "sehr hohe Priorität"
+        }
+      ],
+      "randomizeOptions": false
+    }
+  ],
+  "logic": [
+    {
+      "targetType": "question",
+      "targetId": "q13",
+      "condition": {
+        "equals": {
+          "questionId": "q12",
+          "value": true
+        }
+      }
+    },
+    {
+      "targetType": "question",
+      "targetId": "q14",
+      "condition": {
+        "equals": {
+          "questionId": "q12",
+          "value": true
+        }
+      }
+    },
+    {
+      "targetType": "question",
+      "targetId": "q22",
+      "condition": {
+        "equals": {
+          "questionId": "q21",
+          "value": false
+        }
+      }
+    }
+  ],
+  "scales": [
+    {
+      "id": "scale-service-quality",
+      "label": "Wahrgenommene Qualität digitaler Angebote",
+      "items": [
+        {
+          "questionId": "q06",
+          "reverse": false
+        },
+        {
+          "questionId": "q07",
+          "reverse": false
+        },
+        {
+          "questionId": "q08",
+          "reverse": true
+        },
+        {
+          "questionId": "q09",
+          "reverse": false
+        },
+        {
+          "questionId": "q10",
+          "reverse": false
+        }
+      ],
+      "score": {
+        "method": "mean",
+        "minimumAnsweredRatio": 0.8
+      },
+      "analysis": {
+        "reliability": [
+          "cronbach_alpha"
+        ]
+      }
+    },
+    {
+      "id": "scale-digital-confidence",
+      "label": "Digitale Selbstsicherheit",
+      "items": [
+        {
+          "questionId": "q26",
+          "reverse": false
+        },
+        {
+          "questionId": "q27",
+          "reverse": false
+        },
+        {
+          "questionId": "q28",
+          "reverse": true
+        },
+        {
+          "questionId": "q29",
+          "reverse": false
+        },
+        {
+          "questionId": "q30",
+          "reverse": false
+        }
+      ],
+      "score": {
+        "method": "mean",
+        "minimumAnsweredRatio": 0.8
+      },
+      "analysis": {
+        "reliability": [
+          "cronbach_alpha"
+        ]
+      }
+    }
+  ],
+  "analysis": {
+    "defaults": {
+      "confidenceLevel": 0.95,
+      "missingPolicy": "exclude_pairwise"
+    },
+    "questions": {
+      "q01": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "q04": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true,
+        "confidenceInterval": true
+      },
+      "q23": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true,
+        "confidenceInterval": true
+      },
+      "q32": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      }
+    },
+    "correlations": [
+      {
+        "id": "corr-01",
+        "left": "q04",
+        "right": "q23",
+        "method": "spearman"
+      },
+      {
+        "id": "corr-02",
+        "left": "q06",
+        "right": "q10",
+        "method": "spearman"
+      }
+    ],
+    "crossTables": [
+      {
+        "id": "xtab-01",
+        "row": "q01",
+        "column": "q17",
+        "association": "cramers_v"
+      },
+      {
+        "id": "xtab-02",
+        "row": "q03",
+        "column": "q31",
+        "association": "cramers_v"
+      }
+    ],
+    "comparisons": []
+  },
+  "participantFields": [
+    {
+      "id": "email",
+      "label": "E-Mail",
+      "type": "email",
+      "required": true
+    },
+    {
+      "id": "lastName",
+      "label": "Nachname",
+      "type": "string",
+      "required": true
+    },
+    {
+      "id": "firstName",
+      "label": "Vorname",
+      "type": "string",
+      "required": true
+    },
+    {
+      "id": "title",
+      "label": "Titel",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "texts": {
+    "invitation": "Sehr geehrte/r {{salutation}},\n\nwir laden Sie zur Umfrage „{{surveyTitle}}“ ein. Die Teilnahme ist bis {{expiresAt}} möglich.\n\nLink: {{inviteUrl}}\nPasswort: {{password}}\n\nDie Befragung ist anonym. Zwischenstände werden ausschließlich lokal in Ihrem Browser gespeichert.",
+    "reminder": "Sehr geehrte/r {{salutation}},\n\nwir erinnern an die Umfrage „{{surveyTitle}}“, die am {{expiresAt}} endet. Falls Sie bereits teilgenommen haben, betrachten Sie diese Nachricht bitte als gegenstandslos.\n\nLink: {{inviteUrl}}\nPasswort: {{password}}",
+    "personalThanksEmail": null,
+    "surveyDescription": "Die Befragung untersucht Nutzung und Bewertung digitaler Angebote. Sie können die Bearbeitung unterbrechen und auf demselben Gerät mit demselben Link fortsetzen.",
+    "completionThanks": "Vielen Dank. Ihre Antworten wurden endgültig und anonym gespeichert.",
+    "resultsInformation": "Über die Ergebnisse wird nach Abschluss der Auswertung über die regulären Informationskanäle des Beispielverbands informiert.",
+    "alreadyCompleted": "Diese Umfrage wurde mit diesem Zugang bereits abgeschlossen. Die Antworten sind endgültig festgeschrieben.",
+    "expired": "Diese Umfrage ist beendet. Eine weitere Teilnahme ist nicht möglich."
+  }
+}

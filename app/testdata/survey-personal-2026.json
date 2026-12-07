@@ -1,0 +1,542 @@
+{
+  "schemaVersion": "1.0",
+  "id": "survey-personal-2026",
+  "slug": "veranstaltungsfeedback-2026",
+  "state": "published",
+  "mode": "personal",
+  "title": "Veranstaltungsfeedback 2026 – Testbefragung",
+  "description": "Synthetische persönliche Testumfrage.",
+  "startAt": "2026-09-10T08:00:00+02:00",
+  "expiresAt": "2026-10-01T18:00:00+02:00",
+  "publishedAt": "2026-09-10T07:50:00+02:00",
+  "privacy": {
+    "controller": {
+      "name": "Beispielverband e. V.",
+      "address": "Musterstraße 1, 00000 Musterstadt",
+      "email": "datenschutz@example.com"
+    },
+    "purpose": "Auswertung einer synthetischen Testveranstaltung.",
+    "legalBasis": {
+      "type": "consent",
+      "reference": "Testfixture; produktiv projektspezifisch zu prüfen"
+    },
+    "specialCategoryData": false,
+    "privacyNotice": "Bei dieser Testumfrage werden Antworten dem eingeladenen Teilnehmer zugeordnet.",
+    "dataSubjectContact": "datenschutz@example.com"
+  },
+  "retention": {
+    "participantDataDays": 90,
+    "responseDataDays": 180,
+    "outboxDataDays": 60,
+    "reportDataDays": 365,
+    "auditDataDays": 180
+  },
+  "methodology": {
+    "population": {
+      "type": "closed_population",
+      "size": 8
+    },
+    "sampling": {
+      "type": "census"
+    },
+    "pretest": {
+      "performed": true,
+      "notes": "Technischer Test."
+    }
+  },
+  "sections": [
+    {
+      "id": "psec-01",
+      "title": "Teilnahme und Inhalt",
+      "description": "",
+      "order": 1,
+      "questionIds": [
+        "p01",
+        "p02",
+        "p03",
+        "p04"
+      ]
+    },
+    {
+      "id": "psec-02",
+      "title": "Format und Zukunft",
+      "description": "",
+      "order": 2,
+      "questionIds": [
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "p01",
+      "type": "boolean",
+      "text": "Haben Sie an der Veranstaltung vollständig teilgenommen?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "p02",
+      "type": "likert",
+      "text": "Die Inhalte waren für meine berufliche Praxis relevant.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "p03",
+      "type": "likert",
+      "text": "Die Veranstaltung war klar strukturiert.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": 1,
+          "label": "trifft überhaupt nicht zu"
+        },
+        {
+          "value": 2,
+          "label": "trifft eher nicht zu"
+        },
+        {
+          "value": 3,
+          "label": "teils/teils"
+        },
+        {
+          "value": 4,
+          "label": "trifft eher zu"
+        },
+        {
+          "value": 5,
+          "label": "trifft völlig zu"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "p04",
+      "type": "numeric_scale",
+      "text": "Wie bewerten Sie die Veranstaltung insgesamt?",
+      "required": true,
+      "measurementLevel": "metric",
+      "analysis": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "scale": {
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "minLabel": "sehr schlecht",
+        "maxLabel": "sehr gut"
+      }
+    },
+    {
+      "id": "p05",
+      "type": "single_choice",
+      "text": "Welches Format bevorzugen Sie künftig?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "presence",
+          "label": "Präsenz"
+        },
+        {
+          "value": "online",
+          "label": "Online"
+        },
+        {
+          "value": "hybrid",
+          "label": "Hybrid"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "p06",
+      "type": "multiple_choice",
+      "text": "Welche Themen wünschen Sie künftig?",
+      "required": false,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "law",
+          "label": "Recht"
+        },
+        {
+          "value": "tech",
+          "label": "Technik"
+        },
+        {
+          "value": "management",
+          "label": "Kanzleimanagement"
+        },
+        {
+          "value": "network",
+          "label": "Networking"
+        }
+      ],
+      "minSelections": 0,
+      "maxSelections": 3,
+      "randomizeOptions": true
+    },
+    {
+      "id": "p07",
+      "type": "ranking",
+      "text": "Ordnen Sie die folgenden Aspekte nach Bedeutung.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "rankFrequencies": true,
+        "meanRank": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "content",
+          "label": "Inhalt"
+        },
+        {
+          "value": "speaker",
+          "label": "Referierende"
+        },
+        {
+          "value": "network",
+          "label": "Austausch"
+        },
+        {
+          "value": "materials",
+          "label": "Unterlagen"
+        }
+      ],
+      "randomizeOptions": true
+    },
+    {
+      "id": "p08",
+      "type": "matrix",
+      "text": "Bewerten Sie folgende Bestandteile.",
+      "required": true,
+      "measurementLevel": "ordinal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true,
+        "median": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "rows": [
+        {
+          "value": "speaker",
+          "label": "Referierende"
+        },
+        {
+          "value": "materials",
+          "label": "Unterlagen"
+        },
+        {
+          "value": "organization",
+          "label": "Organisation"
+        }
+      ],
+      "columns": [
+        {
+          "value": 1,
+          "label": "sehr schlecht"
+        },
+        {
+          "value": 2,
+          "label": "eher schlecht"
+        },
+        {
+          "value": 3,
+          "label": "mittel"
+        },
+        {
+          "value": 4,
+          "label": "eher gut"
+        },
+        {
+          "value": 5,
+          "label": "sehr gut"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "p09",
+      "type": "boolean",
+      "text": "Möchten Sie zu einer Folgeveranstaltung eingeladen werden?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": true,
+          "label": "Ja"
+        },
+        {
+          "value": false,
+          "label": "Nein"
+        }
+      ],
+      "randomizeOptions": false
+    },
+    {
+      "id": "p10",
+      "type": "single_choice",
+      "text": "Welche Tageszeit wäre für eine Folgeveranstaltung am günstigsten?",
+      "required": true,
+      "measurementLevel": "nominal",
+      "analysis": {
+        "frequencies": true,
+        "percentages": true
+      },
+      "comment": {
+        "enabled": false,
+        "required": false,
+        "maxLength": 0,
+        "includeInReports": false
+      },
+      "options": [
+        {
+          "value": "morning",
+          "label": "Vormittag"
+        },
+        {
+          "value": "afternoon",
+          "label": "Nachmittag"
+        },
+        {
+          "value": "evening",
+          "label": "Abend"
+        }
+      ],
+      "randomizeOptions": true
+    }
+  ],
+  "logic": [
+    {
+      "targetType": "question",
+      "targetId": "p10",
+      "condition": {
+        "equals": {
+          "questionId": "p09",
+          "value": true
+        }
+      }
+    }
+  ],
+  "scales": [
+    {
+      "id": "scale-event-quality",
+      "label": "Veranstaltungsqualität",
+      "items": [
+        {
+          "questionId": "p02",
+          "reverse": false
+        },
+        {
+          "questionId": "p03",
+          "reverse": false
+        }
+      ],
+      "score": {
+        "method": "mean",
+        "minimumAnsweredRatio": 1.0
+      },
+      "analysis": {
+        "reliability": [
+          "cronbach_alpha"
+        ]
+      }
+    }
+  ],
+  "analysis": {
+    "defaults": {
+      "confidenceLevel": 0.95,
+      "missingPolicy": "exclude_pairwise"
+    },
+    "questions": {
+      "p04": {
+        "mean": true,
+        "median": true,
+        "standardDeviation": true
+      }
+    },
+    "correlations": [
+      {
+        "id": "pcorr-01",
+        "left": "p02",
+        "right": "p04",
+        "method": "spearman"
+      }
+    ],
+    "crossTables": [
+      {
+        "id": "pxtab-01",
+        "row": "p05",
+        "column": "p09",
+        "association": "cramers_v"
+      }
+    ],
+    "comparisons": []
+  },
+  "participantFields": [
+    {
+      "id": "email",
+      "label": "E-Mail",
+      "type": "email",
+      "required": true
+    },
+    {
+      "id": "lastName",
+      "label": "Nachname",
+      "type": "string",
+      "required": true
+    },
+    {
+      "id": "firstName",
+      "label": "Vorname",
+      "type": "string",
+      "required": true
+    },
+    {
+      "id": "title",
+      "label": "Titel",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": "organization",
+      "label": "Organisation",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "texts": {
+    "invitation": "Sehr geehrte/r {{salutation}},\n\nbitte nehmen Sie bis {{expiresAt}} an „{{surveyTitle}}“ teil.\n\nLink: {{inviteUrl}}\nPasswort: {{password}}",
+    "reminder": "Sehr geehrte/r {{salutation}},\n\nIhre Rückmeldung zu „{{surveyTitle}}“ ist noch nicht abgeschlossen. Die Umfrage endet am {{expiresAt}}.\n\nLink: {{inviteUrl}}\nPasswort: {{password}}",
+    "personalThanksEmail": "Sehr geehrte/r {{salutation}},\n\nvielen Dank für Ihre Teilnahme an „{{surveyTitle}}“.",
+    "surveyDescription": "Persönliche Testbefragung. Ihr Zwischenstand kann serverseitig gespeichert und später fortgesetzt werden.",
+    "completionThanks": "Vielen Dank. Ihre Antworten wurden gespeichert.",
+    "resultsInformation": "Informationen zu Ergebnissen erhalten Sie nach Abschluss gesondert.",
+    "alreadyCompleted": "Sie haben diese Befragung bereits abgeschlossen.",
+    "expired": "Diese Befragung ist beendet."
+  }
+}

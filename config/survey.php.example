@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+$root = str_replace('\\', '/', dirname(__DIR__));
+
+return [
+    'dataRoot' => $root . '/data',
+    'baseUrl' => 'http://127.0.0.1:8080',
+    'invitationPepper' => 'GENERATED_BY_INIT',
+    'journalKey' => 'GENERATED_BY_INIT',
+    'requireHttps' => false,
+    'participantSessionTtl' => 14400,
+];

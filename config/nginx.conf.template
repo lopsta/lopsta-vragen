@@ -1,0 +1,71 @@
+worker_processes  1;
+
+error_log  "{{LOG_DIR}}/nginx-error.log" warn;
+pid        "{{RUNTIME_DIR}}/nginx.pid";
+
+events {
+    worker_connections  1024;
+}
+
+http {
+    include       "{{MIME_TYPES}}";
+    default_type  application/octet-stream;
+
+    server_tokens off;
+    access_log off;
+    sendfile on;
+    keepalive_timeout 65;
+    client_max_body_size 2m;
+
+    server {
+        listen {{HTTP_HOST}}:{{HTTP_PORT}};
+        server_name localhost;
+
+        root "{{APP_PUBLIC}}";
+        index index.html;
+
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header X-Frame-Options "DENY" always;
+        add_header Referrer-Policy "no-referrer" always;
+        add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+        add_header Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+
+        location ^~ /api/ {
+            fastcgi_param QUERY_STRING       $query_string;
+            fastcgi_param REQUEST_METHOD     $request_method;
+            fastcgi_param CONTENT_TYPE       $content_type;
+            fastcgi_param CONTENT_LENGTH     $content_length;
+            fastcgi_param SCRIPT_FILENAME    "{{PHP_ENTRY}}";
+            fastcgi_param SCRIPT_NAME        /index.php;
+            fastcgi_param REQUEST_URI        $request_uri;
+            fastcgi_param DOCUMENT_URI       $document_uri;
+            fastcgi_param DOCUMENT_ROOT      "{{APP_BACKEND_PUBLIC}}";
+            fastcgi_param SERVER_PROTOCOL    $server_protocol;
+            fastcgi_param REQUEST_SCHEME     $scheme;
+            fastcgi_param HTTPS              $https if_not_empty;
+            fastcgi_param GATEWAY_INTERFACE  CGI/1.1;
+            fastcgi_param SERVER_SOFTWARE    nginx/$nginx_version;
+            fastcgi_param REMOTE_ADDR        $remote_addr;
+            fastcgi_param REMOTE_PORT        $remote_port;
+            fastcgi_param SERVER_ADDR        $server_addr;
+            fastcgi_param SERVER_PORT        $server_port;
+            fastcgi_param SERVER_NAME        $server_name;
+            fastcgi_param REDIRECT_STATUS    200;
+            fastcgi_param HTTP_COOKIE        $http_cookie;
+            fastcgi_param HTTP_X_CSRF_TOKEN  $http_x_csrf_token;
+
+            fastcgi_pass {{FASTCGI_HOST}}:{{FASTCGI_PORT}};
+            fastcgi_connect_timeout 10s;
+            fastcgi_read_timeout 30s;
+            fastcgi_send_timeout 30s;
+        }
+
+        location / {
+            try_files $uri $uri/ /index.html;
+        }
+
+        location ~ \.php$ {
+            return 404;
+        }
+    }
+}
